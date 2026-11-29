@@ -1,0 +1,9 @@
+numpy
+scipy
+sympy
+matplotlib
+pandas
+astropy
+lightkurve
+batman-package
+emcee
