@@ -2,7 +2,7 @@
 
 Supplementary code, data, and teaching materials for the manuscript:
 
-> Agung, A. "Teaching the Definite Integral with Exoplanet Transits: An
+> Agung, A., Musdar, M. & Cirua, A. A. A. "Teaching the Definite Integral with Exoplanet Transits: An
 > Integral-Based Light-Curve Model Applied to TESS Data of WASP-18 b."
 > Submitted to *Jurnal Penelitian & Pengembangan Pendidikan Fisika* (JPPPF).
 
