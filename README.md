@@ -1,10 +1,10 @@
-# Teaching the Definite Integral with Exoplanet Transits
+# Teaching the Definite Integral with TESS Transits of WASP-18 b
 
 Supplementary code, data, and teaching materials for the manuscript:
 
-> Agung, A., Musdar, M. & Cirua, A. A. A. "Teaching the Definite Integral with Exoplanet Transits: An
-> Integral-Based Light-Curve Model Applied to TESS Data of WASP-18 b."
-> Submitted to *Jurnal Penelitian & Pengembangan Pendidikan Fisika* (JPPPF).
+> Agung, A., Musdar, M., & Cirua, A. A. A. "Teaching the definite integral
+> with TESS transits of WASP-18 b: An integral-based light-curve model."
+> Submitted to *Momentum: Physics Education Journal* (2026).
 
 The paper builds a transiting-exoplanet light-curve model from a single
 definite integral in polar coordinates, validates it against the `batman`
