@@ -3,7 +3,7 @@
 Supplementary code, data, and teaching materials for the manuscript:
 
 > Agung, A., Musdar, M., & Cirua, A. A. A. "Teaching the definite integral
-> with TESS transits of WASP-18 b: An integral-based light-curve model."
+> with TESS transits of WASP-18 b: Model and instructional design."
 > Submitted to *Momentum: Physics Education Journal* (2026).
 
 The paper builds a transiting-exoplanet light-curve model from a single
@@ -28,7 +28,9 @@ notebooks/   Tier 3 computational project
   Tingkat3_Transit_WASP18_dosen.ipynb       Instructor version (answer key)
 results/
   hasil_wasp18.json      Fitted parameters with uncertainties
-  gambar_wasp18.png      Figure 1 of the paper
+  gambar_wasp18.png      Figure 2 of the paper
+  fig_ring_geometry.png  Figure 1 of the paper
+  fig_three_tiers.png    Figure 3 of the paper
 worksheet/   See worksheet/README.md for the Tier 1 spreadsheet
 ```
 
